@@ -34,6 +34,6 @@ crontab -e
 * * * * * docker run -v /tmp:/tmp <이미지 이름>
 ```
 
-별표는 cron 문법입니다. 자세한 사항은 https://en.wikipedia.org/wiki/Cron를 참조해주세요. 해당 프로젝트에서는 매 시간 단위로 크롤러를 실행시키는 것을 권장드리고 있습니다.
+별표는 cron 문법입니다. 자세한 사항은 https://en.wikipedia.org/wiki/Cron 를 참조해주세요. 해당 프로젝트에서는 매 시간 단위로 크롤러를 실행시키는 것을 권장드리고 있습니다.
 
 로그는 /tmp에 저장되어 로그를 별도로 확인하실 수 있습니다.
